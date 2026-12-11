@@ -1,0 +1,21 @@
+[
+    {
+        "id": "morph_001",
+        "anonymized": "Mieszkam w [city].",
+        "validation_regex": "Mieszkam w [A-ZĄĆĘŁŃÓŚŹŻ][a-zTc-źćęłńóśźż]+(ie|u|y|ej)\\.",
+        "description": "Locative case for city (w ...)"
+    },
+    {
+        "id": "morph_002",
+        "anonymized": "To jest [name].",
+        "validation_regex": "To jest [A-ZĄĆĘŁŃÓŚŹŻ][a-zTc-źćęłńóśźż]+(a|y|o)?\\.",
+        "description": "Nominative case for name"
+    },
+    {
+        "id": "morph_003",
+        "anonymized": "Nie lubię [surname].",
+        "validation_regex": "Nie lubię [A-ZĄĆĘŁŃÓŚŹŻ][a-zTc-źćęłńóśźż]+(ej|a|i|y)\\.",
+        "description": "Genitive/Accusative for surname"
+    }
+]
+

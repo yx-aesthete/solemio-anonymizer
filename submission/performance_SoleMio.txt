@@ -1,0 +1,8 @@
+Time: 133.00 (Processing 3096 lines)
+Hardware: 
+  Type: CPU / GPU (Metal/MPS) + API
+  Model: Apple M2 Max (Local Inference) + PLLuM-12B (Remote API for Generation)
+API:
+  Czy użyto API PLLUM: TAK (do generacji danych syntetycznych)
+  Czy użyto własnego modelu: TAK (do anonimizacji - HerBERT uruchamiany lokalnie)
+Model: HerBERT (allegro/herbert-base-cased) fine-tuned for NER + Regex Hybrid Engine (Local)

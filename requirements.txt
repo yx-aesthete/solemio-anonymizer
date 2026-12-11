@@ -1,0 +1,10 @@
+langchain
+langchain-openai
+python-dotenv
+pandas
+tqdm
+pytest
+transformers
+torch
+termcolor
+openai

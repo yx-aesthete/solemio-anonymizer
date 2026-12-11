@@ -1,0 +1,38 @@
+[
+    {
+        "id": "1_complaint_letter",
+        "raw": "Szanowni Państwo, piszę w sprawie reklamacji usługi wykonanej przez Jana Nowaka w dniu 12.05.2023 w moim mieszkaniu przy ul. Złotej 44/2 w Warszawie. Pan Nowak przyjechał spóźniony i uszkodził parkiet. Żądam zwrotu kosztów na konto 12 1234 5678 0000 0000 1234 5678. Mój numer kontaktowy to 500-999-888, a email reklamacje@kowalski.pl.",
+        "anonymized": "Szanowni Państwo, piszę w sprawie reklamacji usługi wykonanej przez [name] [surname] w dniu [date] w moim mieszkaniu przy [address] w [city]. Pan [surname] przyjechał spóźniony i uszkodził parkiet. Żądam zwrotu kosztów na konto [bank-account]. Mój numer kontaktowy to [phone], a email [email].",
+        "description": "Formal complaint with full PII set and repeated surname context.",
+        "category": "formal"
+    },
+    {
+        "id": "2_medical_history_snippet",
+        "raw": "Pacjentka Anna Zielińska, PESEL 85010112345, zgłosiła się z bólem głowy. Wcześniej leczona w Szpitalu Wojewódzkim w Gdańsku (ul. Nowe Ogrody 1). Ostatnia wizyta: 10 marca u dr. Marka Kaczmarka. Przepisano leki. Kontakt do osoby upoważnionej: mąż Piotr, tel 600 100 200.",
+        "anonymized": "Pacjentka [name] [surname], PESEL [pesel], zgłosiła się z bólem głowy. Wcześniej leczona w [company] w [city] ([address]). Ostatnia wizyta: [date] u dr. [name] [surname]. Przepisano leki. Kontakt do osoby upoważnionej: mąż [name], tel [phone].",
+        "description": "Medical context with mixed entities (patient, doctor, hospital, relative).",
+        "category": "medical"
+    },
+    {
+        "id": "3_forum_rant",
+        "raw": "Nie polecam sklepu 'Elektronika u Zdziśka' na ul. Prostej w Łodzi!!! Kupiłem tam lapka i padł po tygodniu. Sprzedawca Zdzisław Kręcina (tel 555-666-777) mnie zbył. Oszuści! Moja noga tam więcej nie postanie. Lepiej idźcie do MediaMarkt w galerii.",
+        "anonymized": "Nie polecam sklepu '[company]' na [address] w [city]!!! Kupiłem tam lapka i padł po tygodniu. Sprzedawca [name] [surname] (tel [phone]) mnie zbył. Oszuści! Moja noga tam więcej nie postanie. Lepiej idźcie do [company] w galerii.",
+        "description": "Emotional informal text with negative sentiment and company names.",
+        "category": "informal"
+    },
+    {
+        "id": "4_diary_entry_mixed",
+        "raw": "Drogi Pamiętniku, dziś (14 lutego) spotkałam tego chłopaka z tindera! Ma na imię Grzegorz, jest z Wrocławia, ale studiuje w Krakowie. Spotkaliśmy się pod Adasiem na Rynku. Dał mi swój numer (700 800 900) i powiedział, że mieszka na Krowoderskiej. Chyba się zakochałam... ps. ma 25 lat, więc idealnie.",
+        "anonymized": "Drogi Pamiętniku, dziś ([date]) spotkałam tego chłopaka z tindera! Ma na imię [name], jest z [city], ale studiuje w [city]. Spotkaliśmy się pod Adasiem na Rynku. Dał mi swój numer ([phone]) i powiedział, że mieszka na [address]. Chyba się zakochałam... ps. ma [age] lat, więc idealnie.",
+        "description": "Personal diary entry with multiple cities, colloquialisms ('pod Adasiem'), and partial address.",
+        "category": "personal"
+    },
+    {
+        "id": "5_legal_notice",
+        "raw": "Wezwanie do zapłaty. Dłużnik: Janusz Tracz, zam. Plebania 1, 22-100 Tulczyn. Wierzyciel: Spółdzielnia Mieszkaniowa 'Promyk', NIP 123-456-78-90. Kwota zadłużenia: 1500 PLN. Termin płatności: 7 dni od otrzymania pisma. W razie pytań prosimy o kontakt z windykacją: windykacja@promyk.pl lub pod nr 22 123 45 67.",
+        "anonymized": "Wezwanie do zapłaty. Dłużnik: [name] [surname], zam. [address]. Wierzyciel: [company], NIP [tax-id]. Kwota zadłużenia: 1500 PLN. Termin płatności: 7 dni od otrzymania pisma. W razie pytań prosimy o kontakt z windykacją: [email] lub pod nr [phone].",
+        "description": "Formal legal text with NIP, addresses, and formatting.",
+        "category": "legal"
+    }
+]
+

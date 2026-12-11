@@ -1,0 +1,108 @@
+[
+    {
+        "id": "1_simple_greeting",
+        "raw": "Cześć, jestem Ania z Poznania.",
+        "anonymized": "Cześć, jestem [name] z [city].",
+        "description": "Simple name and city in nominative/genitive context.",
+        "category": "casual"
+    },
+    {
+        "id": "2_formal_address",
+        "raw": "Dane do faktury: Firma XYZ, ul. Marszałkowska 10, 00-001 Warszawa.",
+        "anonymized": "Dane do faktury: [company], [address].",
+        "description": "Company and full address structure.",
+        "category": "formal"
+    },
+    {
+        "id": "3_phone_email_casual",
+        "raw": "Zadzwoń do mnie (500-123-456) albo pisz na jan.kowalski@gmail.com, ok?",
+        "anonymized": "Zadzwoń do mnie ([phone]) albo pisz na [email], ok?",
+        "description": "Phone and email in casual sentence structure.",
+        "category": "casual"
+    },
+    {
+        "id": "4_pesel_context",
+        "raw": "Mój PESEL to 90010112345, proszę o weryfikację.",
+        "anonymized": "Mój PESEL to [pesel], proszę o weryfikację.",
+        "description": "Sensitive numerical data (PESEL).",
+        "category": "sensitive"
+    },
+    {
+        "id": "5_mixed_entities_complex",
+        "raw": "W dniu 12.05.2023 spotkałem się z Panem Nowakiem w Krakowie przy ul. Floriańskiej.",
+        "anonymized": "W dniu [date] spotkałem się z Panem [surname] w [city] przy [address].",
+        "description": "Date, Surname, City, Street address in one sentence.",
+        "category": "formal"
+    },
+    {
+        "id": "6_typo_name",
+        "raw": "Marek, czy to Ty? Słyszałem że Mrek wyjechał.",
+        "anonymized": "[name], czy to Ty? Słyszałem że [name] wyjechał.",
+        "description": "Name with typo (Mrek) - checking robustness.",
+        "category": "casual"
+    },
+    {
+        "id": "7_ambiguous_city",
+        "raw": "Jadę do Łodzi kupić łódź.",
+        "anonymized": "Jadę do [city] kupić łódź.",
+        "description": "City name that is also a common noun (ambiguity check).",
+        "category": "ambiguous"
+    },
+    {
+        "id": "8_document_id",
+        "raw": "Numer dowodu: ABC 123456. Ważny do 2025.",
+        "anonymized": "Numer dowodu: [document-number]. Ważny do [date].",
+        "description": "Document number format.",
+        "category": "sensitive"
+    },
+    {
+        "id": "9_age_gender",
+        "raw": "Mam 25 lat i jestem kobietą.",
+        "anonymized": "Mam [age] lat i jestem [sex].",
+        "description": "Age and gender self-identification.",
+        "category": "casual"
+    },
+    {
+        "id": "10_declension_instrumental",
+        "raw": "Poszedłem na spacer z Kasią i Tomkiem.",
+        "anonymized": "Poszedłem na spacer z [name] i [name].",
+        "description": "Names in instrumental case (narzędnik).",
+        "category": "casual"
+    },
+    {
+        "id": "11_company_inc",
+        "raw": "Pracuję w Microsoft Sp. z o.o. od roku.",
+        "anonymized": "Pracuję w [company] od roku.",
+        "description": "Complex company name with suffix.",
+        "category": "formal"
+    },
+    {
+        "id": "12_street_no_number",
+        "raw": "Mieszkam na ulicy Dębowej, to piękna okolica.",
+        "anonymized": "Mieszkam na [address], to piękna okolica.",
+        "description": "Street address without specific building number.",
+        "category": "casual"
+    },
+    {
+        "id": "13_multiple_dates",
+        "raw": "Urodziłem się 01-01-1990, a ślub wziąłem 20 maja 2015.",
+        "anonymized": "Urodziłem się [date], a ślub wziąłem [date].",
+        "description": "Different date formats in one text.",
+        "category": "formal"
+    },
+    {
+        "id": "14_foreign_context",
+        "raw": "My name is John, ale mieszkam w Warszawie.",
+        "anonymized": "My name is [name], ale mieszkam w [city].",
+        "description": "Mixed language context.",
+        "category": "ambiguous"
+    },
+    {
+        "id": "15_contextual_surname",
+        "raw": "Czy to ta słynna Kowalska? Nie, to inna Kowalska.",
+        "anonymized": "Czy to ta słynna [surname]? Nie, to inna [surname].",
+        "description": "Repeated surname in different contexts.",
+        "category": "ambiguous"
+    }
+]
+

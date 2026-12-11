@@ -1,0 +1,38 @@
+[
+    {
+        "id": "ctx_001",
+        "raw": "Mieszkam w Warszawie.",
+        "anonymized": "Mieszkam w [city].",
+        "expected_tags": ["[city]"],
+        "description": "City in locative context (location)"
+    },
+    {
+        "id": "ctx_002",
+        "raw": "Mieszkam przy ul. Marszałkowskiej 10 w Warszawie.",
+        "anonymized": "Mieszkam przy [address].",
+        "expected_tags": ["[address]"],
+        "description": "City as part of full address"
+    },
+    {
+        "id": "ctx_003",
+        "raw": "Jadę do Krakowa.",
+        "anonymized": "Jadę do [city].",
+        "expected_tags": ["[city]"],
+        "description": "City in genitive (destination)"
+    },
+    {
+        "id": "ctx_004",
+        "raw": "Spotkałem Annę Kowalską.",
+        "anonymized": "Spotkałem [name] [surname].",
+        "expected_tags": ["[name]", "[surname]"],
+        "description": "Name/Surname in accusative"
+    },
+    {
+        "id": "ctx_005",
+        "raw": "To jest Anna Kowalska.",
+        "anonymized": "To jest [name] [surname].",
+        "expected_tags": ["[name]", "[surname]"],
+        "description": "Name/Surname in nominative"
+    }
+]
+
